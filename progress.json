@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T09:41:16.413Z",
+  "generated_at": "2026-12-22T02:51:54.494Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-11-17T09:41:14.600Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:27": {
+      "kind": "problem",
+      "id": "27",
+      "title": "Transformation Matrix from Basis B to C",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/27",
+      "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
+      "first_solved_at": "2026-12-22T02:51:53.572Z",
+      "last_pushed_at": "2026-12-22T02:51:53.572Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
